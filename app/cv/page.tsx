@@ -13,6 +13,8 @@ export default function Page() {
           <p className="font-sans text-s"> Undergraduate researcher at McGill University (BSc Computer Science & Biology), specializing in computational genomics and bioinformatics. 
           Currently conducting research at the RI-MUHC on facets and pipelines of ctDNA. Oriented toward graduate study 
           in computational biology, with a focus on human clinical applications.</p>
+
+          
           
         </div>
 
@@ -267,6 +269,16 @@ export default function Page() {
               </p>
             </div>
           </Section>
+
+          <Section label="Contact Me">
+            <p className="text-sm space-y-1"> 
+            <span className="font-semibold">eliza.kishan@mail.mcgill.ca</span>
+            <br />
+            Please give me a day to get back to you. Details as to where you are contacting me from,
+            and an informative subject line allows me to get back to you with the best response possible.
+            </p>
+          </Section>
+          
 
         </div>
       </div>
