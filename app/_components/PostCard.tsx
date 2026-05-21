@@ -18,11 +18,14 @@ export default function PostCard({ post, index }: { post: PostMeta; index: numbe
           </h2>
           <div className="flex gap-2 items-center">
             {post.tags.map((tag, i) => (
-              <span key={tag} className="font-mono text-[11px] text-zinc-400">
-                {tag}{i < post.tags.length - 1 && <span className="mx-1">·</span>}
+              <span key={tag} className="rounded-full border px-2.5 py-0.5 text-xs font-medium hover:bg-accent transition-colors mr-2">
+                #{tag}{i < post.tags.length - 1 && <span className="mx-1">·</span>}
               </span>
             ))}
           </div>
+          <p className="font-serif text-[11px] text-zinc-800 group-hover:text-[var(--color-green-dark)] transition-colors">
+            {post.excerpt}
+          </p>
         </div>
 
         {/* Date */}
