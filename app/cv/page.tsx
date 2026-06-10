@@ -13,6 +13,8 @@ export default function Page() {
           <p className="font-sans text-s"> Undergraduate researcher at McGill University (BSc Computer Science & Biology), specializing in computational genomics and bioinformatics. 
           Currently conducting research at the RI-MUHC on facets and pipelines of ctDNA. Oriented toward graduate study 
           in computational biology, with a focus on human clinical applications.</p>
+
+          
           
         </div>
 
@@ -74,6 +76,20 @@ export default function Page() {
             />
 
             <Entry
+              title="Przybyl Lab, RI-MUHC"
+              location="Montréal, Canada"
+              role="Student Bioinformatician"
+              dates="Apr 2025 – Current"
+              bullets={[
+                "Conducted an independent project on analysis of accuracy and predictive capacity of methylation-to-copy number variation software.",
+                "Assisted in data analysis across laboratory projects.",
+                "Independently presented summer research at an internal research day in the form of a poster.",
+                "Continued the current project stipended under a grant on leiomyosarcoma/leiomyoma.",
+                "Continuing the project on LMS/LM with digital advising to finish the project"
+              ]}
+            />
+
+            <Entry
               title="McGill Biology Student Union"
               location="Montréal, Canada"
               role="Vice President Academic"
@@ -85,18 +101,7 @@ export default function Page() {
                 "Represent, more widely, student interests of the Faculty of Science on the Faculty of Science Academic Committee.",
               ]}
             />
-            <Entry
-              title="Przybyl Lab, RI-MUHC"
-              location="Montréal, Canada"
-              role="Student Bioinformatician"
-              dates="Apr 2025 – Apr 2026"
-              bullets={[
-                "Conducted an independent project on analysis of accuracy and predictive capacity of methylation-to-copy number variation software.",
-                "Assisted in data analysis across laboratory projects.",
-                "Independently presented summer research at an internal research day in the form of a poster.",
-                "Continuing the current project stipended under a grant on leiomyosarcoma/leiomyoma.",
-              ]}
-            />
+            
             
             <Entry
               title="Wolfram Mathematica"
@@ -124,18 +129,6 @@ export default function Page() {
 
           <Section label="Volunteering">
             <Entry
-              title="SSUNS"
-              location="Montréal, Canada"
-              role="Vice-Chair – ICJ"
-              dates="Mar 2026 – Nov 2026"
-              bullets={[
-                "Vice-chairing the International Court of Justice conference in a Model UN environment for a highly prominent MUN high-school conference in Canada and North America.",
-                "Writing a research guide for delegates to the SSUNS-ICJ as part of a team of four individuals.",
-                "Involved in decision making related to the conduct of delegates, feedback, as well as award assignments.",
-                "Conducted deep research into the legal reasoning and int'l law behind the case of the Vihear Temple (Cambodia v. Thailand)."
-              ]}
-            />
-            <Entry
               title="Peer Support Center of the SSMU"
               location="Montréal, Canada"
               role="Equity & Accessibility Coordinator"
@@ -147,6 +140,30 @@ export default function Page() {
                 "Execute policy on de-escalation and resolve internal conflicts within the service.",
               ]}
             />
+            <Entry
+              title="McMUN"
+              location="Montréal, Canada"
+              role="Chair - ECLAC"
+              dates="June 2026 – Jan 2027"
+              bullets={[
+                "Chairing the Economic Commission of Latin America & the Caribbean in a Model UN environment for a highly prominent MUN conference in Canada and North America, ranked second on the circuit.",
+                "Writing a research guide for delegates to the ADB as part of a team of four individuals.",
+                "Involved in decision making related to the conduct of delegates, feedback, as well as award assignments.",
+              ]}
+            />
+            <Entry
+              title="SSUNS"
+              location="Montréal, Canada"
+              role="Vice-Chair – ICJ"
+              dates="Mar 2026 – Nov 2026"
+              bullets={[
+                "Vice-chairing the International Court of Justice conference in a Model UN environment for a highly prominent MUN high-school conference in Canada and North America.",
+                "Writing a research guide for delegates to the SSUNS-ICJ as part of a team of four individuals.",
+                "Involved in decision making related to the conduct of delegates, feedback, as well as award assignments.",
+                "Conducted deep research into the legal reasoning and int'l law behind the case of the Vihear Temple (Cambodia v. Thailand)."
+              ]}
+            />
+            
             <Entry
               title="McMUN"
               location="Montréal, Canada"
@@ -267,6 +284,16 @@ export default function Page() {
               </p>
             </div>
           </Section>
+
+          <Section label="Contact Me">
+            <p className="text-sm space-y-1"> 
+            <span className="font-semibold">eliza.kishan [at] mail.mcgill.ca</span>
+            <br />
+            Please give me a day to get back to you. Details as to where you are contacting me from,
+            and an informative subject line allows me to get back to you with the best response possible.
+            </p>
+          </Section>
+          
 
         </div>
       </div>
