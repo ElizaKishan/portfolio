@@ -69,8 +69,13 @@ export default function Page() {
       </div>
 
       <div className="mb-2">
-        <p className="max-w-3xl text-sm text-zinc-400 dark:text-zinc-600">
-
+        <h1 className="font-[Menlo] text-zinc-600 text-lg leading-10 tracking-tight">Tech Services</h1>
+        <p className="max-w-3xl text-sm text-zinc-500 dark:text-zinc-600">
+          I run a couple services for my friends. If you are a friend and want access to one of these services, just talk to me and I will see what I can do :)
+          <br className="mb-2"/>
+          <Link className="text-blue-500" href="https://scientific.elizakishan.com">CUDA-accelerated Scientific Computing</Link>
+          <br className="mb-2"/>
+          <Link className="text-blue-500" href="https://books.elizakishan.com">Shared Book Library</Link>
         </p>
       </div>
 
