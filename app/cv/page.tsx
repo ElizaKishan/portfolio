@@ -66,12 +66,22 @@ export default function Page() {
 
           <Section label="Experience">
             <Entry
+              title="Foulkes Lab, RI-MUHC"
+              location="Montréal, Canada"
+              role="Undergraduate Student"
+              dates="Nov 2026 – Present"
+              bullets={[
+                "TBD"
+              ]}
+            />
+            
+            <Entry
               title="Burnier Lab, RI-MUHC"
               location="Montréal, Canada"
-              role="Summer Student - Bioinformatician"
+              role="Undergraduate Student"
               dates="May 2026 – Present"
               bullets={[
-                "Conducting an guided project in ctDNA pipeline streamlining as a summer student under guidance of senior bioinformatics staff."
+                "Completed a pipeline automation utilizing Snakemake for calling SNVs in ctDNA."
               ]}
             />
 
@@ -79,7 +89,7 @@ export default function Page() {
               title="Przybyl Lab, RI-MUHC"
               location="Montréal, Canada"
               role="Student Bioinformatician"
-              dates="Apr 2025 – Current"
+              dates="Apr 2025 – Apr 2026"
               bullets={[
                 "Conducted an independent project on analysis of accuracy and predictive capacity of methylation-to-copy number variation software.",
                 "Assisted in data analysis across laboratory projects.",
@@ -132,7 +142,7 @@ export default function Page() {
               title="Peer Support Center of the SSMU"
               location="Montréal, Canada"
               role="Equity & Accessibility Coordinator"
-              dates="May 2025 – Present"
+              dates="May 2025 – Nov 2026"
               bullets={[
                 "Advocate for increased equity & accessibility in the PSC and the services it offers.",
                 "Monitor and implement advances in equity as to better serve the student committee.",
