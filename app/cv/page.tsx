@@ -139,18 +139,6 @@ export default function Page() {
 
           <Section label="Volunteering">
             <Entry
-              title="Peer Support Center of the SSMU"
-              location="Montréal, Canada"
-              role="Equity & Accessibility Coordinator"
-              dates="May 2025 – Nov 2026"
-              bullets={[
-                "Advocate for increased equity & accessibility in the PSC and the services it offers.",
-                "Monitor and implement advances in equity as to better serve the student committee.",
-                "Sit on the SSMU EDI Roundtable.",
-                "Execute policy on de-escalation and resolve internal conflicts within the service.",
-              ]}
-            />
-            <Entry
               title="McMUN"
               location="Montréal, Canada"
               role="Chair - ECLAC"
@@ -171,6 +159,19 @@ export default function Page() {
                 "Writing a research guide for delegates to the SSUNS-ICJ as part of a team of four individuals.",
                 "Involved in decision making related to the conduct of delegates, feedback, as well as award assignments.",
                 "Conducted deep research into the legal reasoning and int'l law behind the case of the Vihear Temple (Cambodia v. Thailand)."
+              ]}
+            />
+
+            <Entry
+              title="Peer Support Center of the SSMU"
+              location="Montréal, Canada"
+              role="Equity & Accessibility Coordinator"
+              dates="May 2025 – Nov 2026"
+              bullets={[
+                "Advocate for increased equity & accessibility in the PSC and the services it offers.",
+                "Monitor and implement advances in equity as to better serve the student committee.",
+                "Sit on the SSMU EDI Roundtable.",
+                "Execute policy on de-escalation and resolve internal conflicts within the service.",
               ]}
             />
             
