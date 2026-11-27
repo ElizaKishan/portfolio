@@ -76,6 +76,8 @@ export default function Page() {
           <Link className="text-blue-500" href="https://scientific.elizakishan.com">CUDA-accelerated Scientific Computing</Link>
           <br className="mb-2"/>
           <Link className="text-blue-500" href="https://books.elizakishan.com">Shared Book Library</Link>
+          <br className="mb-2"/>
+          <Link className="text-blue-500" href="https://mc.elizakishan.com">Minecraft Server</Link>
         </p>
       </div>
 
