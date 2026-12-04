@@ -25,11 +25,12 @@ export default function Page() {
             <Entry
               title="Faculty of Science, McGill University"
               location="Montréal, Canada"
-              role="BSc. Computer Science & Biology"
+              role="BSc. Computer Science & Biology (Minor: Mathematics)"
               dates="2024 – 2027 (expected)"
               bullets={[
                 "Advisors: Paul Olioff, Nancy Nelson & Mioara Morisca",
                 "Specific focus on genomics & bioengineering applications.",
+                "Math minor with a focus on statistics and applied mathematics for ML",
               ]}
             />
             <Entry
